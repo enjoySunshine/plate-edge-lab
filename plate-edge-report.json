@@ -1,0 +1,304 @@
+{
+  "plate": {
+    "width": 6,
+    "height": 4,
+    "radius": 0.5,
+    "center": [
+      3,
+      2
+    ]
+  },
+  "originalRectangle": {
+    "corners": [
+      {
+        "id": "bl",
+        "point": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "br",
+        "point": [
+          6,
+          0
+        ]
+      },
+      {
+        "id": "tr",
+        "point": [
+          6,
+          4
+        ]
+      },
+      {
+        "id": "tl",
+        "point": [
+          0,
+          4
+        ]
+      }
+    ],
+    "area": 24,
+    "perimeter": 20,
+    "areaFixed4": "24.0000",
+    "perimeterFixed4": "20.0000"
+  },
+  "straightEdges": [
+    {
+      "id": "bottom",
+      "start": [
+        0.5,
+        0
+      ],
+      "end": [
+        5.5,
+        0
+      ],
+      "length": 5
+    },
+    {
+      "id": "right",
+      "start": [
+        6,
+        0.5
+      ],
+      "end": [
+        6,
+        3.5
+      ],
+      "length": 3
+    },
+    {
+      "id": "top",
+      "start": [
+        5.5,
+        4
+      ],
+      "end": [
+        0.5,
+        4
+      ],
+      "length": 5
+    },
+    {
+      "id": "left",
+      "start": [
+        0,
+        3.5
+      ],
+      "end": [
+        0,
+        0.5
+      ],
+      "length": 3
+    }
+  ],
+  "arcSegments": [
+    {
+      "id": "br",
+      "center": [
+        5.5,
+        0.5
+      ],
+      "start": [
+        5.5,
+        0
+      ],
+      "end": [
+        6,
+        0.5
+      ],
+      "radius": 0.5,
+      "arcLength": 0.7853981633974483,
+      "arcLengthFixed4": "0.7854"
+    },
+    {
+      "id": "tr",
+      "center": [
+        5.5,
+        3.5
+      ],
+      "start": [
+        6,
+        3.5
+      ],
+      "end": [
+        5.5,
+        4
+      ],
+      "radius": 0.5,
+      "arcLength": 0.7853981633974483,
+      "arcLengthFixed4": "0.7854"
+    },
+    {
+      "id": "tl",
+      "center": [
+        0.5,
+        3.5
+      ],
+      "start": [
+        0.5,
+        4
+      ],
+      "end": [
+        0,
+        3.5
+      ],
+      "radius": 0.5,
+      "arcLength": 0.7853981633974483,
+      "arcLengthFixed4": "0.7854"
+    },
+    {
+      "id": "bl",
+      "center": [
+        0.5,
+        0.5
+      ],
+      "start": [
+        0,
+        0.5
+      ],
+      "end": [
+        0.5,
+        0
+      ],
+      "radius": 0.5,
+      "arcLength": 0.7853981633974483,
+      "arcLengthFixed4": "0.7854"
+    }
+  ],
+  "lengths": {
+    "straightTotal": 16,
+    "measuredStraightTotal": 16,
+    "arcEach": 0.7853981633974483,
+    "arcTotal": 3.141592653589793,
+    "arcTotalFixed4": "3.1416",
+    "perimeter": 19.141592653589793,
+    "perimeterFixed4": "19.1416"
+  },
+  "area": {
+    "sharp": 24,
+    "removedPerCorner": 0.05365045915063793,
+    "removedTotal": 0.21460183660255172,
+    "rounded": 23.78539816339745,
+    "roundedFixed4": "23.7854",
+    "expression": "23 + π/4"
+  },
+  "centroid": [
+    3,
+    2
+  ],
+  "pointChecks": [
+    {
+      "id": "sharp-br-6-0",
+      "label": "右下原尖角 (6, 0)",
+      "point": [
+        6,
+        0
+      ],
+      "role": "original sharp corner left as alignment mark",
+      "classification": {
+        "inside": false,
+        "boundary": false,
+        "outside": true,
+        "signedDistance": 0.20710678118654757
+      },
+      "relatedCenter": [
+        5.5,
+        0.5
+      ],
+      "centerDistance": 0.7071067811865476,
+      "centerDistanceFixed4": "0.7071"
+    },
+    {
+      "id": "near-br-5-9-0-1",
+      "label": "靠近尖角 (5.9, 0.1)",
+      "point": [
+        5.9,
+        0.1
+      ],
+      "role": "near-tip point outside the rounded contour",
+      "classification": {
+        "inside": false,
+        "boundary": false,
+        "outside": true,
+        "signedDistance": 0.06568542494923824
+      },
+      "relatedCenter": [
+        5.5,
+        0.5
+      ],
+      "centerDistance": 0.5656854249492383,
+      "centerDistanceFixed4": "0.5657"
+    },
+    {
+      "id": "bottom-mid-3-0-1",
+      "label": "底边中段 (3, 0.1)",
+      "point": [
+        3,
+        0.1
+      ],
+      "role": "interior point just above the bottom straight edge",
+      "classification": {
+        "inside": true,
+        "boundary": false,
+        "outside": false,
+        "signedDistance": -0.10000000000000009
+      },
+      "relatedCenter": null,
+      "centerDistance": null,
+      "centerDistanceFixed4": null
+    },
+    {
+      "id": "center-3-2",
+      "label": "牌子中心 (3, 2)",
+      "point": [
+        3,
+        2
+      ],
+      "role": "symmetry center and interior point",
+      "classification": {
+        "inside": true,
+        "boundary": false,
+        "outside": false,
+        "signedDistance": -2
+      },
+      "relatedCenter": null,
+      "centerDistance": null,
+      "centerDistanceFixed4": null
+    },
+    {
+      "id": "br-arc-start-5-5-0",
+      "label": "右下圆弧起点 (5.5, 0)",
+      "point": [
+        5.5,
+        0
+      ],
+      "role": "tangent endpoint on the thick rounded outline",
+      "classification": {
+        "inside": true,
+        "boundary": true,
+        "outside": false,
+        "signedDistance": 0
+      },
+      "relatedCenter": [
+        5.5,
+        0.5
+      ],
+      "centerDistance": 0.5,
+      "centerDistanceFixed4": "0.5000"
+    }
+  ],
+  "artifacts": {
+    "svg": "plate-edge.svg",
+    "html": "plate-edge.html",
+    "index": "index.html"
+  },
+  "screenView": {
+    "left": 96,
+    "bottom": 520,
+    "scale": 84
+  },
+  "svgPathD": "M 138 520 L 558 520 A 42 42 0 0 0 600 478 L 600 226 A 42 42 0 0 0 558 184 L 138 184 A 42 42 0 0 0 96 226 L 96 478 A 42 42 0 0 0 138 520 Z"
+}

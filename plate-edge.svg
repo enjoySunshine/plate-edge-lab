@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="plate-edge-diagram" xmlns="http://www.w3.org/2000/svg" width="720" height="650" viewBox="0 0 720 650" role="img" aria-labelledby="plate-edge-title plate-edge-desc">
+  <title id="plate-edge-title">横 6 竖 4 名牌的 R=0.5 圆角轮廓</title>
+  <desc id="plate-edge-desc">直角矩形 (0,0)、(6,0)、(6,4)、(0,4) 画细线，面积 24、周长 20。圆角轮廓保留四条直线：底边 (0.5,0) 到 (5.5,0) 长 5，右边 (6,0.5) 到 (6,3.5) 长 3，顶边 (5.5,4) 到 (0.5,4) 长 5，左边 (0,3.5) 到 (0,0.5) 长 3；四个圆心分别为 (5.5,0.5)、(5.5,3.5)、(0.5,3.5)、(0.5,0.5)，每段半径 0.5 的四分之一圆弧。直边总长 16，弧长合计 3.1416，轮廓总长 19.1416，圆角面积 23.7854，即 23 加四分之一个圆周率。尖角 (6,0) 距右下圆心 0.7071，点 (5.9,0.1) 距离 0.5657，均在轮廓外；(3,0.1) 与中心 (3,2) 在轮廓内；(5.5,0) 在粗线上。</desc>
+
+  <style>
+    .svg-text { font-family: Arial, 'Helvetica Neue', Helvetica, 'DejaVu Sans', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif; }
+    .grid-line { stroke: #e6edf5; stroke-width: 1; }
+    .dimension-line { stroke: #aab6c5; stroke-width: 1.2; fill: none; }
+    .dimension-extension { stroke: #cbd5e1; stroke-width: 1; }
+    .dimension-text { font-family: Arial, 'Helvetica Neue', Helvetica, 'DejaVu Sans', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif; font-size: 13px; fill: #64748b; font-weight: 600; }
+    .tick { font-family: Arial, 'Helvetica Neue', Helvetica, 'DejaVu Sans', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif; font-size: 12px; fill: #94a3b8; }
+    .sharp-rectangle { fill: none; stroke: #7c8aa0; stroke-width: 1.8; stroke-linejoin: miter; }
+    .rounded-fill { fill: #eaf2ff; fill-opacity: 0.92; }
+    .rounded-outline { fill: none; stroke: #0f172a; stroke-width: 5.5; stroke-linecap: round; stroke-linejoin: round; }
+    .endpoint-marker { fill: #ffffff; stroke: #0f172a; stroke-width: 2.2; }
+    .center-marker line { stroke: #1d4ed8; stroke-width: 2; stroke-linecap: round; }
+    .center-marker circle { fill: #1d4ed8; }
+    .center-label { font-family: Arial, 'Helvetica Neue', Helvetica, 'DejaVu Sans', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif; font-size: 13px; font-weight: 700; fill: #1d4ed8; stroke: #ffffff; stroke-width: 3.2px; paint-order: stroke; stroke-linejoin: round; }
+    .sharp-tip { fill: #ffffff; stroke: #dc2626; stroke-width: 2.4; }
+    .sharp-label { font-family: Arial, 'Helvetica Neue', Helvetica, 'DejaVu Sans', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif; font-size: 14px; font-weight: 800; fill: #b91c1c; stroke: #ffffff; stroke-width: 3px; paint-order: stroke; stroke-linejoin: round; }
+    .sample-orange { fill: #ea580c; stroke: #ffffff; stroke-width: 1.8; }
+    .sample-green { fill: #16a34a; stroke: #ffffff; stroke-width: 2; }
+    .sample-center { fill: #2563eb; stroke: #ffffff; stroke-width: 2.4; }
+    .sample-label { font-family: Arial, 'Helvetica Neue', Helvetica, 'DejaVu Sans', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif; font-size: 13px; font-weight: 700; stroke: #ffffff; stroke-width: 3.2px; paint-order: stroke; stroke-linejoin: round; }
+    .callout-line { stroke: #ea580c; stroke-width: 1.3; stroke-dasharray: 3 3; fill: none; }
+    .legend-text { font-family: Arial, 'Helvetica Neue', Helvetica, 'DejaVu Sans', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif; font-size: 13px; fill: #334155; font-weight: 600; }
+  </style>
+
+  <rect x="0" y="0" width="720" height="650" fill="#ffffff"/>
+
+  <g id="coordinate-grid">
+        <line class="grid-line" x1="96" y1="184" x2="96" y2="520"/>
+    <line class="grid-line" x1="180" y1="184" x2="180" y2="520"/>
+    <line class="grid-line" x1="264" y1="184" x2="264" y2="520"/>
+    <line class="grid-line" x1="348" y1="184" x2="348" y2="520"/>
+    <line class="grid-line" x1="432" y1="184" x2="432" y2="520"/>
+    <line class="grid-line" x1="516" y1="184" x2="516" y2="520"/>
+    <line class="grid-line" x1="600" y1="184" x2="600" y2="520"/>
+    <line class="grid-line" x1="96" y1="520" x2="600" y2="520"/>
+    <line class="grid-line" x1="96" y1="436" x2="600" y2="436"/>
+    <line class="grid-line" x1="96" y1="352" x2="600" y2="352"/>
+    <line class="grid-line" x1="96" y1="268" x2="600" y2="268"/>
+    <line class="grid-line" x1="96" y1="184" x2="600" y2="184"/>
+  </g>
+
+  <g id="dimensions">
+    <line class="dimension-extension" x1="96" y1="520" x2="96" y2="592"/>
+    <line class="dimension-extension" x1="600" y1="520" x2="600" y2="592"/>
+    <line class="dimension-line" x1="96" y1="585" x2="600" y2="585"/>
+    <line class="dimension-line" x1="90" y1="580" x2="90" y2="590"/>
+    <line class="dimension-line" x1="606" y1="580" x2="606" y2="590"/>
+    <text class="dimension-text" x="348" y="610" text-anchor="middle">横 6 · 直角原板宽度</text>
+
+    <line class="dimension-extension" x1="96" y1="184" x2="45" y2="184"/>
+    <line class="dimension-extension" x1="96" y1="520" x2="45" y2="520"/>
+    <line class="dimension-line" x1="52" y1="184" x2="52" y2="520"/>
+    <line class="dimension-line" x1="47" y1="184" x2="57" y2="184"/>
+    <line class="dimension-line" x1="47" y1="520" x2="57" y2="520"/>
+    <text class="dimension-text" transform="translate(28 352) rotate(-90)" text-anchor="middle">竖 4 · 直角原板高度</text>
+  </g>
+
+  <g id="axis-ticks">
+    <text class="tick" x="96" y="544" text-anchor="middle">0</text>
+    <text class="tick" x="180" y="544" text-anchor="middle">1</text>
+    <text class="tick" x="264" y="544" text-anchor="middle">2</text>
+    <text class="tick" x="348" y="544" text-anchor="middle">3</text>
+    <text class="tick" x="432" y="544" text-anchor="middle">4</text>
+    <text class="tick" x="516" y="544" text-anchor="middle">5</text>
+    <text class="tick" x="600" y="544" text-anchor="middle">6</text>
+    <text class="tick" x="82" y="524" text-anchor="end">0</text>
+    <text class="tick" x="82" y="440" text-anchor="end">1</text>
+    <text class="tick" x="82" y="356" text-anchor="end">2</text>
+    <text class="tick" x="82" y="272" text-anchor="end">3</text>
+    <text class="tick" x="82" y="188" text-anchor="end">4</text>
+  </g>
+
+  <!-- 圆角后围起来的板面 -->
+  <path id="rounded-plate-fill" class="rounded-fill" d="M 138 520 L 558 520 A 42 42 0 0 0 600 478 L 600 226 A 42 42 0 0 0 558 184 L 138 184 A 42 42 0 0 0 96 226 L 96 478 A 42 42 0 0 0 138 520 Z"/>
+
+  <!-- 直角原板：细线，完整保留四个 90° 尖角和角部直边延长段 -->
+  <path id="sharp-rectangle" class="sharp-rectangle" d="M 96 520 L 600 520 L 600 184 L 96 184 Z"/>
+
+  <!-- 最终铣削轮廓：四段直线 + 四段四分之一圆弧 -->
+  <path id="rounded-outline" class="rounded-outline" d="M 138 520 L 558 520 A 42 42 0 0 0 600 478 L 600 226 A 42 42 0 0 0 558 184 L 138 184 A 42 42 0 0 0 96 226 L 96 478 A 42 42 0 0 0 138 520 Z"/>
+
+  <g id="arc-centers">
+    <g id="center-br" class="center-marker">
+      <line x1="548" y1="478" x2="568" y2="478"/>
+      <line x1="558" y1="468" x2="558" y2="488"/>
+      <circle cx="558" cy="478" r="3.4"/>
+      <text class="center-label" x="540" y="459" text-anchor="end">圆心 (5.5, 0.5)</text>
+    </g>
+    <g id="center-tr" class="center-marker">
+      <line x1="548" y1="226" x2="568" y2="226"/>
+      <line x1="558" y1="216" x2="558" y2="236"/>
+      <circle cx="558" cy="226" r="3.4"/>
+      <text class="center-label" x="540" y="207" text-anchor="end">圆心 (5.5, 3.5)</text>
+    </g>
+    <g id="center-tl" class="center-marker">
+      <line x1="128" y1="226" x2="148" y2="226"/>
+      <line x1="138" y1="216" x2="138" y2="236"/>
+      <circle cx="138" cy="226" r="3.4"/>
+      <text class="center-label" x="156" y="207" text-anchor="start">圆心 (0.5, 3.5)</text>
+    </g>
+    <g id="center-bl" class="center-marker">
+      <line x1="128" y1="478" x2="148" y2="478"/>
+      <line x1="138" y1="468" x2="138" y2="488"/>
+      <circle cx="138" cy="478" r="3.4"/>
+      <text class="center-label" x="156" y="459" text-anchor="start">圆心 (0.5, 0.5)</text>
+    </g>
+  </g>
+
+  <g id="arc-line-endpoints">
+      <circle id="endpoint-bottom-left" class="endpoint-marker" cx="138" cy="520" r="5.2">
+        <title>(0.5, 0)：直线与圆弧的切点，位于粗轮廓上</title>
+      </circle>
+      <circle id="endpoint-bottom-right" class="endpoint-marker" cx="558" cy="520" r="5.2">
+        <title>(5.5, 0)：直线与圆弧的切点，位于粗轮廓上</title>
+      </circle>
+      <circle id="endpoint-right-bottom" class="endpoint-marker" cx="600" cy="478" r="5.2">
+        <title>(6, 0.5)：直线与圆弧的切点，位于粗轮廓上</title>
+      </circle>
+      <circle id="endpoint-right-top" class="endpoint-marker" cx="600" cy="226" r="5.2">
+        <title>(6, 3.5)：直线与圆弧的切点，位于粗轮廓上</title>
+      </circle>
+      <circle id="endpoint-top-right" class="endpoint-marker" cx="558" cy="184" r="5.2">
+        <title>(5.5, 4)：直线与圆弧的切点，位于粗轮廓上</title>
+      </circle>
+      <circle id="endpoint-top-left" class="endpoint-marker" cx="138" cy="184" r="5.2">
+        <title>(0.5, 4)：直线与圆弧的切点，位于粗轮廓上</title>
+      </circle>
+      <circle id="endpoint-left-top" class="endpoint-marker" cx="96" cy="226" r="5.2">
+        <title>(0, 3.5)：直线与圆弧的切点，位于粗轮廓上</title>
+      </circle>
+      <circle id="endpoint-left-bottom" class="endpoint-marker" cx="96" cy="478" r="5.2">
+        <title>(0, 0.5)：直线与圆弧的切点，位于粗轮廓上</title>
+      </circle>
+  </g>
+
+  <g id="original-sharp-corners">
+    <g id="sharp-corner-bl">
+      <polygon class="sharp-tip" points="96,512.5 103.5,520 96,527.5 88.5,520">
+        <title>左下角尖角 (0, 0)：直角原板尖角，留在粗圆角轮廓外面作对位</title>
+      </polygon>
+      <text class="sharp-label" x="84" y="507" text-anchor="end">(0, 0)</text>
+    </g>
+    <g id="sharp-corner-br">
+      <polygon class="sharp-tip" points="600,512.5 607.5,520 600,527.5 592.5,520">
+        <title>右下角尖角 (6, 0)：直角原板尖角，留在粗圆角轮廓外面作对位</title>
+      </polygon>
+      <text class="sharp-label" x="612" y="507" text-anchor="start">(6, 0)</text>
+    </g>
+    <g id="sharp-corner-tr">
+      <polygon class="sharp-tip" points="600,176.5 607.5,184 600,191.5 592.5,184">
+        <title>右上角尖角 (6, 4)：直角原板尖角，留在粗圆角轮廓外面作对位</title>
+      </polygon>
+      <text class="sharp-label" x="612" y="174" text-anchor="start">(6, 4)</text>
+    </g>
+    <g id="sharp-corner-tl">
+      <polygon class="sharp-tip" points="96,176.5 103.5,184 96,191.5 88.5,184">
+        <title>左上角尖角 (0, 4)：直角原板尖角，留在粗圆角轮廓外面作对位</title>
+      </polygon>
+      <text class="sharp-label" x="84" y="174" text-anchor="end">(0, 4)</text>
+    </g>
+  </g>
+
+  <g id="workshop-sample-points">
+    <line class="callout-line" x1="566" y1="500" x2="586.6" y2="510.6"/>
+    <text class="sample-label" x="558" y="486" text-anchor="end" fill="#ea580c">
+      <tspan x="558" dy="0">(5.9, 0.1) · 轮廓外</tspan>
+      <tspan x="558" dy="17">距右下圆心 0.5657</tspan>
+    </text>
+    <circle id="sample-near-tip-5-9-0-1" class="sample-orange" cx="591.6" cy="511.6" r="4.6"/>
+
+    <circle id="sample-bottom-mid-3-0-1" class="sample-green" cx="348" cy="511.6" r="5.2"/>
+    <text class="sample-label" x="348" y="490" text-anchor="middle" fill="#16a34a">(3, 0.1) · 板内</text>
+
+    <circle id="plate-center-3-2" class="sample-center" cx="348" cy="352" r="7.2"/>
+    <text class="sample-label" x="364" y="340" fill="#1d4ed8">牌子中心 (3, 2)</text>
+
+    <text id="label-br-arc-start" class="sample-label" x="558" y="566" text-anchor="middle" fill="#0f172a">(5.5, 0) · 粗线弧端</text>
+    <text id="label-right-br-endpoint" class="sample-label" x="612" y="470" text-anchor="start" fill="#0f172a">(6, 0.5)</text>
+  </g>
+
+  <g id="legend">
+    <line x1="96" y1="632" x2="128" y2="632" stroke="#7c8aa0" stroke-width="1.8"/>
+    <text class="legend-text" x="136" y="637">直角矩形细线</text>
+
+    <line x1="260" y1="632" x2="294" y2="632" stroke="#0f172a" stroke-width="5.5" stroke-linecap="round"/>
+    <text class="legend-text" x="302" y="637">圆角轮廓粗线</text>
+
+    <polygon points="455,625 462,632 455,639 448,632" fill="#ffffff" stroke="#dc2626" stroke-width="2.2"/>
+    <text class="legend-text" x="470" y="637">红色菱形：四个露在粗线外的原尖角</text>
+  </g>
+</svg>

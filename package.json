@@ -34,6 +34,8 @@
     "typecheck": "tsc --project tsconfig.json",
     "test": "vitest run",
     "test:watch": "vitest",
+    "test:plate-edge": "node --test test/plate-edge.test.mjs",
+    "build:plate-edge": "node scripts/build-plate-edge.mjs",
     "test:coverage": "vitest run --coverage",
     "test:browser": "node scripts/browser-smoke.mjs",
     "test:visual": "vitest run --project visual",
